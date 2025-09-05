@@ -1,5 +1,15 @@
 {
   "projects": {
-    "default": "fresh-katale"
-  }
+    "default": "freshkatale-app"
+  },
+  "targets": {
+    "fresh-katale": {
+      "hosting": {
+        "default": [
+          "freshkatale"
+        ]
+      }
+    }
+  },
+  "etags": {}
 }
